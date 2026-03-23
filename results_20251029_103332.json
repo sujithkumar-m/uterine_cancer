@@ -1,0 +1,139 @@
+{
+  "positive_cases": 118,
+  "negative_cases": 717,
+  "total_patients": 835,
+  "model_performance": {
+    "random_forest": {
+      "accuracy": 0.7904191616766467,
+      "auc_score": 0.4634324009324009,
+      "precision": 0.13333333333333333,
+      "recall": 0.08333333333333333,
+      "f1_score": 0.10256410256410256,
+      "training_time": 0.2476034164428711
+    },
+    "gradient_boosting": {
+      "accuracy": 0.8083832335329342,
+      "auc_score": 0.5236013986013985,
+      "precision": 0.21428571428571427,
+      "recall": 0.125,
+      "f1_score": 0.15789473684210525,
+      "training_time": 0.48588085174560547
+    },
+    "logistic_regression": {
+      "accuracy": 0.7005988023952096,
+      "auc_score": 0.5187937062937062,
+      "precision": 0.19047619047619047,
+      "recall": 0.3333333333333333,
+      "f1_score": 0.24242424242424243,
+      "training_time": 0.01550436019897461
+    }
+  },
+  "best_model": "gradient_boosting",
+  "best_model_evaluation": {
+    "model_name": "gradient_boosting",
+    "accuracy": 0.8083832335329342,
+    "auc_score": 0.5236013986013985,
+    "precision": 0.21428571428571427,
+    "recall": 0.125,
+    "f1_score": 0.15789473684210525,
+    "confusion_matrix": [
+      [
+        132,
+        11
+      ],
+      [
+        21,
+        3
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.8627450980392157,
+        "recall": 0.9230769230769231,
+        "f1-score": 0.8918918918918919,
+        "support": 143.0
+      },
+      "1": {
+        "precision": 0.21428571428571427,
+        "recall": 0.125,
+        "f1-score": 0.15789473684210525,
+        "support": 24.0
+      },
+      "accuracy": 0.8083832335329342,
+      "macro avg": {
+        "precision": 0.538515406162465,
+        "recall": 0.5240384615384616,
+        "f1-score": 0.5248933143669986,
+        "support": 167.0
+      },
+      "weighted avg": {
+        "precision": 0.7695533303141616,
+        "recall": 0.8083832335329342,
+        "f1-score": 0.7864072708068927,
+        "support": 167.0
+      }
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "Hormonal Contraceptives (years)",
+      "importance": 0.3492771798337289
+    },
+    {
+      "feature": "Age",
+      "importance": 0.2819549674615302
+    },
+    {
+      "feature": "age_group",
+      "importance": 0.062204767110505176
+    },
+    {
+      "feature": "IUD (years)",
+      "importance": 0.0609843251742138
+    },
+    {
+      "feature": "Smokes (years)",
+      "importance": 0.05343654544026684
+    },
+    {
+      "feature": "any_std",
+      "importance": 0.03908834142003832
+    },
+    {
+      "feature": "IUD",
+      "importance": 0.037392736950368904
+    },
+    {
+      "feature": "STDs: Number of diagnosis",
+      "importance": 0.035646700057301146
+    },
+    {
+      "feature": "STDs (number)",
+      "importance": 0.030511088684881744
+    },
+    {
+      "feature": "STDs",
+      "importance": 0.014230333453128715
+    },
+    {
+      "feature": "STDs:vulvo-perineal condylomatosis",
+      "importance": 0.010546924358275285
+    },
+    {
+      "feature": "STDs:HIV",
+      "importance": 0.009725675148272672
+    },
+    {
+      "feature": "STDs:genital herpes",
+      "importance": 0.00556209843186078
+    },
+    {
+      "feature": "STDs:HPV",
+      "importance": 0.004979175787254515
+    },
+    {
+      "feature": "STDs:condylomatosis",
+      "importance": 0.004459140688373187
+    }
+  ]
+}
